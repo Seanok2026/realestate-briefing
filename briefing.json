@@ -1,7 +1,35 @@
 {
-  "date": "2026.11.28",
+  "date": "2026.11.29",
   "data_month": "2026년 10월",
   "videos": [
+    {
+      "channel": "부읽남TV",
+      "title": "경기 인천까지 번지고 있어요, 앞으로 집값 무서울 겁니다 [한문도 교수 풀버전]",
+      "link": "https://www.youtube.com/watch?v=7kSMu5ExhKU",
+      "pub_ts": 1795914018.0,
+      "pub_date": "11/29"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "내년 전세 1억 7천 올려줘야 하는 월급쟁이들 정말 큰일납니다 [빠숑]",
+      "link": "https://www.youtube.com/shorts/2n1sHjpeMS8",
+      "pub_ts": 1795905033.0,
+      "pub_date": "11/28"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "서울 경기도 아파트 여기 보세요, 내년부터 무섭게 오를 겁니다 [빠숑 김학렬 소장 3부]",
+      "link": "https://www.youtube.com/watch?v=qPExQe_Dzc8",
+      "pub_ts": 1795842006.0,
+      "pub_date": "11/28"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "강남 아파트 지금이 기회입니다, 10년에 한두 번 올까 말까 합니다 [빠숑]",
+      "link": "https://www.youtube.com/shorts/ZerW9qWdW94",
+      "pub_ts": 1795836637.0,
+      "pub_date": "11/28"
+    },
     {
       "channel": "월급쟁이부자들TV",
       "title": "\"금리 인상, 집값은 비상\" 결국 분위기 더 싸해진 서울 부동산 상황, 앞으로 이렇게 흘러갑니다 (주간머니이슈_부동산편)",
@@ -36,34 +64,6 @@
       "link": "https://www.youtube.com/watch?v=bf1G6G9Rb7M",
       "pub_ts": 1795766412.0,
       "pub_date": "11/27"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "\"30대가 17억 집을 삽니다\" 지금 부동산에서 벌어지는 이상현상",
-      "link": "https://www.youtube.com/watch?v=ZHaz4fmYT_4",
-      "pub_ts": 1795690816.0,
-      "pub_date": "11/26"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "”분위기 싸해진 서울 부동산” 2027년 집값은 ‘이렇게’ 변한다 [빠숑 김학렬 소장 1부]",
-      "link": "https://www.youtube.com/watch?v=IVDWGxpAWCA",
-      "pub_ts": 1795683606.0,
-      "pub_date": "11/26"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "경기 북부 사람은 어떡하죠, 지금이라도 집 팔고 서울 살까요? [바이집 상담소]",
-      "link": "https://www.youtube.com/watch?v=JD2ugL3VClc",
-      "pub_ts": 1795680035.0,
-      "pub_date": "11/26"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "강남 아닌 곳 재건축 가지고 계시면 지금 빨리 집 파세요 [한문도 교수]",
-      "link": "https://www.youtube.com/shorts/C_OcbEZZZ-w",
-      "pub_ts": 1795663821.0,
-      "pub_date": "11/26"
     },
     {
       "channel": "월급쟁이부자들TV",
