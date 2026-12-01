@@ -1,7 +1,49 @@
 {
-  "date": "2026.11.30",
+  "date": "2026.12.01",
   "data_month": "2026년 11월",
   "videos": [
+    {
+      "channel": "부읽남TV",
+      "title": "\"72억 건물이 두 달 만에 52억 됐다\" 월세 보고 상가 투자했다가 망하는 진짜 이유 [이장원 세무사 4부]",
+      "link": "https://www.youtube.com/watch?v=ajo9Kll-oY8",
+      "pub_ts": 1796112000.0,
+      "pub_date": "12/01"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "전세값 꺾이기 시작하면 집값 폭등 신호탄입니다 [쏘쿨]",
+      "link": "https://www.youtube.com/shorts/LMz9UPRZbYE",
+      "pub_ts": 1796077806.0,
+      "pub_date": "11/30"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "전국 부동산 송두리째 뒤집힐 충격적인 정책 또 나왔다 [이장원 세무사 3부]",
+      "link": "https://www.youtube.com/watch?v=yoSh4ylz5-k",
+      "pub_ts": 1796036403.0,
+      "pub_date": "11/30"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "다들 크게 착각하고 있어요, 재개발, 지금 돈 될까 [빠숑 김학렬 소장 4부]",
+      "link": "https://www.youtube.com/watch?v=_2fvspRdnbI",
+      "pub_ts": 1796029211.0,
+      "pub_date": "11/30"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "지금 부동산 분위기 묘하다, 강남, 경기남부 집값 이렇게 된다 [쏘쿨 4부]",
+      "link": "https://www.youtube.com/watch?v=IKTc_VISRrc",
+      "pub_ts": 1796025628.0,
+      "pub_date": "11/30"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "1주택자 '이 가격' 찍히면 내년 보유세 100% 오릅니다 [제네시스박]",
+      "link": "https://www.youtube.com/shorts/rTJR5qAh9L0",
+      "pub_ts": 1796009400.0,
+      "pub_date": "11/30"
+    },
     {
       "channel": "부읽남TV",
       "title": "\"다주택자들 빨리 집 파세요\" 2029년엔 8억 벌어 6억 냅니다 [이장원 세무사]",
@@ -29,48 +71,6 @@
       "link": "https://www.youtube.com/watch?v=d8h4Sd-9dk0",
       "pub_ts": 1795939214.0,
       "pub_date": "11/29"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "지금 전세값이 문제가 아닙니다, 30년간 경험 못한 시장이 올 거예요 [쏘쿨 3부]",
-      "link": "https://www.youtube.com/watch?v=8PNuV2v1kJ4",
-      "pub_ts": 1795928406.0,
-      "pub_date": "11/29"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "7억 전세가 12억 되면 세입자들 결국 '이렇게' 됩니다 [쏘쿨]",
-      "link": "https://www.youtube.com/shorts/XzKefVgPXfw",
-      "pub_ts": 1795923012.0,
-      "pub_date": "11/29"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "서울 집값 이상합니다, 우리가 알던 흐름이 아닙니다 [한문도 교수 풀버전]",
-      "link": "https://www.youtube.com/watch?v=7kSMu5ExhKU",
-      "pub_ts": 1795914018.0,
-      "pub_date": "11/29"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "내년 전세 1억 7천 올려줘야 하는 월급쟁이들 정말 큰일납니다 [빠숑]",
-      "link": "https://www.youtube.com/shorts/2n1sHjpeMS8",
-      "pub_ts": 1795905033.0,
-      "pub_date": "11/28"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "서울 경기도 아파트 여기 보세요, 내년부터 무섭게 오를 겁니다 [빠숑 김학렬 소장 3부]",
-      "link": "https://www.youtube.com/watch?v=qPExQe_Dzc8",
-      "pub_ts": 1795842006.0,
-      "pub_date": "11/28"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "강남 아파트 지금이 기회입니다, 10년에 한두 번 올까 말까 합니다 [빠숑]",
-      "link": "https://www.youtube.com/shorts/ZerW9qWdW94",
-      "pub_ts": 1795836637.0,
-      "pub_date": "11/28"
     },
     {
       "channel": "월급쟁이부자들TV",
@@ -109,50 +109,50 @@
     }
   ],
   "market": {
-    "total_count": 1720,
-    "total_districts": 25,
+    "total_count": 1709,
+    "total_districts": 24,
     "top5_districts": [
+      [
+        "강남구",
+        {
+          "count": 80,
+          "avg": 237111,
+          "max_price": 660000,
+          "max_name": "현대6차(78~81,83,84,86,87동)"
+        }
+      ],
       [
         "용산구",
         {
-          "count": 23,
-          "avg": 242781,
+          "count": 28,
+          "avg": 234820,
           "max_price": 1375000,
           "max_name": "한남더힐"
         }
       ],
       [
-        "강남구",
+        "서초구",
         {
-          "count": 71,
-          "avg": 235970,
-          "max_price": 660000,
-          "max_name": "현대6차(78~81,83,84,86,87동)"
+          "count": 55,
+          "avg": 222322,
+          "max_price": 575000,
+          "max_name": "래미안원베일리"
         }
       ],
       [
         "송파구",
         {
           "count": 100,
-          "avg": 220431,
+          "avg": 221835,
           "max_price": 437300,
           "max_name": "주공아파트 5단지"
         }
       ],
       [
-        "서초구",
-        {
-          "count": 52,
-          "avg": 218043,
-          "max_price": 575000,
-          "max_name": "래미안원베일리"
-        }
-      ],
-      [
         "성동구",
         {
-          "count": 36,
-          "avg": 185372,
+          "count": 43,
+          "avg": 180672,
           "max_price": 330000,
           "max_name": "힐스테이트서울숲리버"
         }
@@ -184,24 +184,24 @@
         "date": "2026.11.04"
       },
       {
+        "name": "현대13차(208~211동)",
+        "dong": "압구정동",
+        "area": 105.45,
+        "price": 576000,
+        "floor": "5",
+        "date": "2026.11.30"
+      },
+      {
         "name": "래미안원베일리",
         "dong": "반포동",
         "area": 84.98,
         "price": 575000,
         "floor": "11",
         "date": "2026.11.09"
-      },
-      {
-        "name": "아크로리버파크",
-        "dong": "반포동",
-        "area": 84.97,
-        "price": 542000,
-        "floor": "8",
-        "date": "2026.11.05"
       }
     ],
-    "songpa_count": 84,
-    "songpa_avg": 227727
+    "songpa_count": 83,
+    "songpa_avg": 231054
   },
   "signals": [
     "수원 아파트: 보유 11.5년 → 장기보유 구간 진입, 매도 우호적",
