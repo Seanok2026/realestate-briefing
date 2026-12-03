@@ -1,33 +1,54 @@
 {
-  "date": "2026.12.02",
-  "data_month": "2026년 11월",
+  "date": "2026.12.03",
+  "data_month": "2026년 12월",
   "videos": [
     {
       "channel": "부읽남TV",
-      "title": "\"세금 5억 더 내라고요?\" 세법 확정, 집값 이렇게 된다",
+      "title": "서울 집값 상승세는 꺾이는데, 전셋값은 왜 더 오를까?",
+      "link": "https://www.youtube.com/watch?v=LPqtKlcStaY",
+      "pub_ts": 1796295626.0,
+      "pub_date": "12/03"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "출퇴근이 너무 먼 17평 구축, 재건축을 기다릴까요 갈아탈까요? [바이집 상담소]",
+      "link": "https://www.youtube.com/watch?v=DnBIbG0N99Y",
+      "pub_ts": 1796284835.0,
+      "pub_date": "12/03"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "같은 30억이어도 10억 3채면 보유세는 3~4배 더 오릅니다 [제네시스박]",
+      "link": "https://www.youtube.com/shorts/4lILQtSn2qU",
+      "pub_ts": 1796281216.0,
+      "pub_date": "12/03"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "20억 이하 집은 신경쓰지 마세요, '이런 집' 보유세 무서울 겁니다 [이장원 세무사]",
+      "link": "https://www.youtube.com/shorts/5jJLzyVaptk",
+      "pub_ts": 1796277625.0,
+      "pub_date": "12/03"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "종부세 억 단위로 올라도 반포 집 팔지 말라고 한 이유 [빠숑]",
+      "link": "https://www.youtube.com/shorts/Pr1-L8BS504",
+      "pub_ts": 1796274011.0,
+      "pub_date": "12/03"
+    },
+    {
+      "channel": "월급쟁이부자들TV",
+      "title": "(충격주의) 19.9% 고금리 리볼빙에 신용대출까지 이용한 30대 가장의 사연 (#구해줘월급 ep.12)",
+      "link": "https://www.youtube.com/watch?v=5h4JGTfdaLM",
+      "pub_ts": 1796248806.0,
+      "pub_date": "12/02"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "세법 결국 확정됐다, 2027년 집값 이렇게 됩니다",
       "link": "https://www.youtube.com/watch?v=THbS6kQJOys",
       "pub_ts": 1796209239.0,
-      "pub_date": "12/02"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "“경기 외곽까지 번질 겁니다” 수도권 집값 이제 이렇게 됩니다 [빠숑 김학렬 소장 풀버전]",
-      "link": "https://www.youtube.com/watch?v=VXkfGQlAnB0",
-      "pub_ts": 1796198431.0,
-      "pub_date": "12/02"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "“경기 외곽까지 번질 겁니다” 수도권 집값 이제 이렇게 됩니다 [쏘쿨 풀버전]",
-      "link": "https://www.youtube.com/watch?v=kgNj-a9r5VU",
-      "pub_ts": 1796194814.0,
-      "pub_date": "12/02"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "재건축 아파트 지금 안 팔고 버티면 결국 '이렇게' 될 겁니다 [빠숑]",
-      "link": "https://www.youtube.com/shorts/_9XmC-mfA-o",
-      "pub_ts": 1796182201.0,
       "pub_date": "12/02"
     },
     {
@@ -36,20 +57,6 @@
       "link": "https://www.youtube.com/watch?v=KwqhX9UrNOA",
       "pub_ts": 1796162439.0,
       "pub_date": "12/01"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "\"72억 건물이 두 달 만에 52억 됐다\" 월세 보고 상가 투자했다가 망하는 진짜 이유 [이장원 세무사 4부]",
-      "link": "https://www.youtube.com/watch?v=ajo9Kll-oY8",
-      "pub_ts": 1796112000.0,
-      "pub_date": "12/01"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "전세값 꺾이기 시작하면 집값 폭등 신호탄입니다 [쏘쿨]",
-      "link": "https://www.youtube.com/shorts/LMz9UPRZbYE",
-      "pub_ts": 1796077806.0,
-      "pub_date": "11/30"
     },
     {
       "channel": "월급쟁이부자들TV",
@@ -99,109 +106,102 @@
       "link": "https://www.youtube.com/watch?v=keBDvYok2TI",
       "pub_ts": 1794780003.0,
       "pub_date": "11/15"
-    },
-    {
-      "channel": "월급쟁이부자들TV",
-      "title": "\"한 번도 경험해 본 적 없는 폭등\" 서울 외곽 월세 27% 상승, 앞으로 수도권 집값 더 무서워질 거예요 (주간머니이슈_부동산편)",
-      "link": "https://www.youtube.com/watch?v=5O6ZL7ZRM7Y",
-      "pub_ts": 1794610829.0,
-      "pub_date": "11/13"
     }
   ],
   "market": {
-    "total_count": 1904,
-    "total_districts": 24,
+    "total_count": 28,
+    "total_districts": 13,
     "top5_districts": [
-      [
-        "강남구",
-        {
-          "count": 87,
-          "avg": 249435,
-          "max_price": 752000,
-          "max_name": "신현대9차"
-        }
-      ],
-      [
-        "서초구",
-        {
-          "count": 57,
-          "avg": 227328,
-          "max_price": 575000,
-          "max_name": "래미안원베일리"
-        }
-      ],
       [
         "송파구",
         {
-          "count": 100,
-          "avg": 221541,
-          "max_price": 437300,
-          "max_name": "주공아파트 5단지"
+          "count": 2,
+          "avg": 190500,
+          "max_price": 195000,
+          "max_name": "송파파인타운7단지"
         }
       ],
       [
-        "마포구",
+        "중랑구",
         {
-          "count": 60,
-          "avg": 148703,
-          "max_price": 259000,
-          "max_name": "마포자이"
+          "count": 1,
+          "avg": 154000,
+          "max_price": 154000,
+          "max_name": "사가정센트럴아이파크"
         }
       ],
       [
-        "동작구",
+        "영등포구",
         {
-          "count": 43,
-          "avg": 146076,
-          "max_price": 229500,
-          "max_name": "래미안로이파크"
+          "count": 3,
+          "avg": 138333,
+          "max_price": 296000,
+          "max_name": "은하"
+        }
+      ],
+      [
+        "성북구",
+        {
+          "count": 2,
+          "avg": 104750,
+          "max_price": 124500,
+          "max_name": "길음동동부센트레빌(1278-0)"
+        }
+      ],
+      [
+        "은평구",
+        {
+          "count": 1,
+          "avg": 90000,
+          "max_price": 90000,
+          "max_name": "라이프미성"
         }
       ]
     ],
     "top5_trades": [
       {
-        "name": "신현대9차",
-        "dong": "압구정동",
-        "area": 152.28,
-        "price": 752000,
+        "name": "은하",
+        "dong": "여의도동",
+        "area": 121.52,
+        "price": 296000,
+        "floor": "4",
+        "date": "2026.12.01"
+      },
+      {
+        "name": "송파파인타운7단지",
+        "dong": "장지동",
+        "area": 84.94,
+        "price": 195000,
+        "floor": "8",
+        "date": "2026.12.01"
+      },
+      {
+        "name": "송파시그니처롯데캐슬",
+        "dong": "거여동",
+        "area": 59.98,
+        "price": 186000,
+        "floor": "25",
+        "date": "2026.12.01"
+      },
+      {
+        "name": "사가정센트럴아이파크",
+        "dong": "면목동",
+        "area": 84.87,
+        "price": 154000,
+        "floor": "22",
+        "date": "2026.12.02"
+      },
+      {
+        "name": "길음동동부센트레빌(1278-0)",
+        "dong": "길음동",
+        "area": 84.844,
+        "price": 124500,
         "floor": "10",
-        "date": "2026.11.17"
-      },
-      {
-        "name": "현대6차(78~81,83,84,86,87동)",
-        "dong": "압구정동",
-        "area": 144.2,
-        "price": 660000,
-        "floor": "9",
-        "date": "2026.11.05"
-      },
-      {
-        "name": "현대6차(78~81,83,84,86,87동)",
-        "dong": "압구정동",
-        "area": 144.7,
-        "price": 645000,
-        "floor": "6",
-        "date": "2026.11.04"
-      },
-      {
-        "name": "신현대12차",
-        "dong": "압구정동",
-        "area": 108.31,
-        "price": 592000,
-        "floor": "6",
-        "date": "2026.11.13"
-      },
-      {
-        "name": "현대13차(208~211동)",
-        "dong": "압구정동",
-        "area": 105.45,
-        "price": 576000,
-        "floor": "5",
-        "date": "2026.11.30"
+        "date": "2026.12.02"
       }
     ],
-    "songpa_count": 83,
-    "songpa_avg": 231242
+    "songpa_count": 1,
+    "songpa_avg": 186000
   },
   "signals": [
     "수원 아파트: 보유 11.5년 → 장기보유 구간 진입, 매도 우호적",
