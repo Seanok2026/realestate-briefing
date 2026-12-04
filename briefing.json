@@ -1,7 +1,28 @@
 {
-  "date": "2026.12.03",
+  "date": "2026.12.04",
   "data_month": "2026년 12월",
   "videos": [
+    {
+      "channel": "월급쟁이부자들TV",
+      "title": "잠실엘스 7억 빠졌다, 송파가 전국에서 제일 많이 떨어진 진짜 이유 | 주간부동산",
+      "link": "https://www.youtube.com/watch?v=n8nuBK5Bz2k",
+      "pub_ts": 1796374817.0,
+      "pub_date": "12/04"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "대출 갚기 vs 주식 투자 저희 어떻게 해야 하나요?",
+      "link": "https://www.youtube.com/watch?v=8lWSrE2FSLk",
+      "pub_ts": 1796371213.0,
+      "pub_date": "12/04"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "종부세 400만 내던 1주택자, 28년 3,400만 원 내는 진짜 이유 [이장원 세무사]",
+      "link": "https://www.youtube.com/shorts/n8ajFsPNyOg",
+      "pub_ts": 1796355015.0,
+      "pub_date": "12/04"
+    },
     {
       "channel": "부읽남TV",
       "title": "서울 집값 상승세는 꺾이는데, 전셋값은 왜 더 오를까?",
@@ -31,24 +52,10 @@
       "pub_date": "12/03"
     },
     {
-      "channel": "부읽남TV",
-      "title": "종부세 억 단위로 올라도 반포 집 팔지 말라고 한 이유 [빠숑]",
-      "link": "https://www.youtube.com/shorts/Pr1-L8BS504",
-      "pub_ts": 1796274011.0,
-      "pub_date": "12/03"
-    },
-    {
       "channel": "월급쟁이부자들TV",
       "title": "(충격주의) 19.9% 고금리 리볼빙에 신용대출까지 이용한 30대 가장의 사연 (#구해줘월급 ep.12)",
       "link": "https://www.youtube.com/watch?v=5h4JGTfdaLM",
       "pub_ts": 1796248806.0,
-      "pub_date": "12/02"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "세법 결국 확정됐다, 2027년 집값 이렇게 됩니다",
-      "link": "https://www.youtube.com/watch?v=THbS6kQJOys",
-      "pub_ts": 1796209239.0,
       "pub_date": "12/02"
     },
     {
@@ -99,18 +106,11 @@
       "link": "https://www.youtube.com/watch?v=1NTyi0IsS7M",
       "pub_ts": 1795039201.0,
       "pub_date": "11/18"
-    },
-    {
-      "channel": "월급쟁이부자들TV",
-      "title": "\"금리 오르는데 부동산 시장 어떻게 될까요?\" 대부분 놓치고 있는 비밀 하나 알려드릴게요 (구해줘월부 기사)",
-      "link": "https://www.youtube.com/watch?v=keBDvYok2TI",
-      "pub_ts": 1794780003.0,
-      "pub_date": "11/15"
     }
   ],
   "market": {
-    "total_count": 28,
-    "total_districts": 13,
+    "total_count": 27,
+    "total_districts": 12,
     "top5_districts": [
       [
         "송파구",
