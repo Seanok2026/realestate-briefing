@@ -1,7 +1,14 @@
 {
-  "date": "2026.12.05",
+  "date": "2026.12.06",
   "data_month": "2026년 12월",
   "videos": [
+    {
+      "channel": "부읽남TV",
+      "title": "반전세로 넘어가는 세입자들, 버티는 길은 따로 있습니다 [조현승 박사 4부]",
+      "link": "https://www.youtube.com/watch?v=xCtQrVd2F8E",
+      "pub_ts": 1796457638.0,
+      "pub_date": "12/05"
+    },
     {
       "channel": "부읽남TV",
       "title": "다들 반대로 생각하고 있어요, 서울 집값 ‘이렇게 될 겁니다 [제네시스박 풀버전]",
@@ -29,34 +36,6 @@
       "link": "https://www.youtube.com/watch?v=n8nuBK5Bz2k",
       "pub_ts": 1796374817.0,
       "pub_date": "12/04"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "대출 갚기 vs 주식 투자 저희 어떻게 해야 하나요?",
-      "link": "https://www.youtube.com/watch?v=8lWSrE2FSLk",
-      "pub_ts": 1796371213.0,
-      "pub_date": "12/04"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "종부세 400만 내던 1주택자, 28년 3,400만 원 내는 진짜 이유 [이장원 세무사]",
-      "link": "https://www.youtube.com/shorts/n8ajFsPNyOg",
-      "pub_ts": 1796355015.0,
-      "pub_date": "12/04"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "서울 집값 상승세는 꺾이는데, 전셋값은 왜 더 오를까?",
-      "link": "https://www.youtube.com/watch?v=LPqtKlcStaY",
-      "pub_ts": 1796295626.0,
-      "pub_date": "12/03"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "출퇴근이 너무 먼 17평 구축, 재건축을 기다릴까요 갈아탈까요? [바이집 상담소]",
-      "link": "https://www.youtube.com/watch?v=DnBIbG0N99Y",
-      "pub_ts": 1796284835.0,
-      "pub_date": "12/03"
     },
     {
       "channel": "월급쟁이부자들TV",
@@ -109,8 +88,8 @@
     }
   ],
   "market": {
-    "total_count": 47,
-    "total_districts": 15,
+    "total_count": 49,
+    "total_districts": 14,
     "top5_districts": [
       [
         "송파구",
@@ -119,15 +98,6 @@
           "avg": 190500,
           "max_price": 195000,
           "max_name": "송파파인타운7단지"
-        }
-      ],
-      [
-        "중랑구",
-        {
-          "count": 1,
-          "avg": 154000,
-          "max_price": 154000,
-          "max_name": "사가정센트럴아이파크"
         }
       ],
       [
@@ -155,6 +125,15 @@
           "avg": 93166,
           "max_price": 124500,
           "max_name": "길음동동부센트레빌(1278-0)"
+        }
+      ],
+      [
+        "은평구",
+        {
+          "count": 6,
+          "avg": 74975,
+          "max_price": 104000,
+          "max_name": "구파발9단지래미안(916~928동)BL3-2"
         }
       ]
     ],
@@ -184,18 +163,18 @@
         "date": "2026.12.01"
       },
       {
-        "name": "사가정센트럴아이파크",
-        "dong": "면목동",
-        "area": 84.87,
-        "price": 154000,
-        "floor": "22",
-        "date": "2026.12.02"
-      },
-      {
         "name": "양평현대6차",
         "dong": "양평동3가",
         "area": 59.98,
         "price": 142000,
+        "floor": "10",
+        "date": "2026.12.02"
+      },
+      {
+        "name": "길음동동부센트레빌(1278-0)",
+        "dong": "길음동",
+        "area": 84.844,
+        "price": 124500,
         "floor": "10",
         "date": "2026.12.02"
       }
