@@ -1,7 +1,21 @@
 {
-  "date": "2026.12.06",
+  "date": "2026.12.07",
   "data_month": "2026년 12월",
   "videos": [
+    {
+      "channel": "부읽남TV",
+      "title": "\"조세 전가는 피할 수 없다\" 종부세 오르면 전월세 세입자 이렇게 됩니다 [아임해피 2부]",
+      "link": "https://www.youtube.com/watch?v=IVnXwL-MKy4",
+      "pub_ts": 1796554815.0,
+      "pub_date": "12/06"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "43억 하던 은마가 29억 5천, 강남 집값 결국 이렇게 됩니다 [아임해피]",
+      "link": "https://www.youtube.com/shorts/4AvMkI4vzxE",
+      "pub_ts": 1796527819.0,
+      "pub_date": "12/06"
+    },
     {
       "channel": "부읽남TV",
       "title": "반전세로 넘어가는 세입자들, 버티는 길은 따로 있습니다 [조현승 박사 4부]",
@@ -10,24 +24,10 @@
       "pub_date": "12/05"
     },
     {
-      "channel": "부읽남TV",
-      "title": "다들 반대로 생각하고 있어요, 서울 집값 ‘이렇게 될 겁니다 [제네시스박 풀버전]",
-      "link": "https://www.youtube.com/watch?v=O152tiDfZhs",
-      "pub_ts": 1796432426.0,
-      "pub_date": "12/05"
-    },
-    {
       "channel": "월급쟁이부자들TV",
       "title": "\"한쪽은 급매, 한쪽은 전세난\" 지금 서울 부동산 시장에서 벌어지고 있는 일 (주간머니이슈_부동산편)",
       "link": "https://www.youtube.com/watch?v=nUWMr81cPAM",
       "pub_ts": 1796425235.0,
-      "pub_date": "12/04"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "부모님 돌아가신 뒤 미뤄 둔 종부세가 무서운 진짜 이유 [이장원 세무사]",
-      "link": "https://www.youtube.com/shorts/Ya6fZdcpohQ",
-      "pub_ts": 1796423420.0,
       "pub_date": "12/04"
     },
     {
@@ -78,18 +78,11 @@
       "link": "https://www.youtube.com/watch?v=zRwiZSQXjlw",
       "pub_ts": 1795219237.0,
       "pub_date": "11/21"
-    },
-    {
-      "channel": "월급쟁이부자들TV",
-      "title": "\"앞으로는 경기 남부가 대세다?\" 실시간 난리난 부동산 현장 상황 (자모의 #주간부동산 11월 3주차)",
-      "link": "https://www.youtube.com/watch?v=ahty5v8hLkk",
-      "pub_ts": 1795078835.0,
-      "pub_date": "11/19"
     }
   ],
   "market": {
-    "total_count": 49,
-    "total_districts": 14,
+    "total_count": 38,
+    "total_districts": 13,
     "top5_districts": [
       [
         "송파구",
@@ -98,6 +91,15 @@
           "avg": 190500,
           "max_price": 195000,
           "max_name": "송파파인타운7단지"
+        }
+      ],
+      [
+        "중랑구",
+        {
+          "count": 1,
+          "avg": 154000,
+          "max_price": 154000,
+          "max_name": "사가정센트럴아이파크"
         }
       ],
       [
@@ -125,15 +127,6 @@
           "avg": 93166,
           "max_price": 124500,
           "max_name": "길음동동부센트레빌(1278-0)"
-        }
-      ],
-      [
-        "은평구",
-        {
-          "count": 6,
-          "avg": 74975,
-          "max_price": 104000,
-          "max_name": "구파발9단지래미안(916~928동)BL3-2"
         }
       ]
     ],
@@ -163,18 +156,18 @@
         "date": "2026.12.01"
       },
       {
+        "name": "사가정센트럴아이파크",
+        "dong": "면목동",
+        "area": 84.87,
+        "price": 154000,
+        "floor": "22",
+        "date": "2026.12.02"
+      },
+      {
         "name": "양평현대6차",
         "dong": "양평동3가",
         "area": 59.98,
         "price": 142000,
-        "floor": "10",
-        "date": "2026.12.02"
-      },
-      {
-        "name": "길음동동부센트레빌(1278-0)",
-        "dong": "길음동",
-        "area": 84.844,
-        "price": 124500,
         "floor": "10",
         "date": "2026.12.02"
       }
