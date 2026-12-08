@@ -1,7 +1,21 @@
 {
-  "date": "2026.12.07",
+  "date": "2026.12.08",
   "data_month": "2026년 12월",
   "videos": [
+    {
+      "channel": "월급쟁이부자들TV",
+      "title": "\"요즘 핫한 부동산 이슈 5가지\" 2027년 더 무서워질 부동산 시장 전망과 앞으로 주목해야 하는 사실들 (서울대 김경민 교수)",
+      "link": "https://www.youtube.com/watch?v=kX_mYHVqOBo",
+      "pub_ts": 1796680836.0,
+      "pub_date": "12/07"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "세금 올려도 강남 집값 크게 안 떨어지는 진짜 이유 [조현승 박사]",
+      "link": "https://www.youtube.com/shorts/IAnHxhjOg6E",
+      "pub_ts": 1796614229.0,
+      "pub_date": "12/07"
+    },
     {
       "channel": "부읽남TV",
       "title": "\"조세 전가는 피할 수 없다\" 종부세 오르면 전월세 세입자 이렇게 됩니다 [아임해피 2부]",
@@ -15,13 +29,6 @@
       "link": "https://www.youtube.com/shorts/4AvMkI4vzxE",
       "pub_ts": 1796527819.0,
       "pub_date": "12/06"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "반전세로 넘어가는 세입자들, 버티는 길은 따로 있습니다 [조현승 박사 4부]",
-      "link": "https://www.youtube.com/watch?v=xCtQrVd2F8E",
-      "pub_ts": 1796457638.0,
-      "pub_date": "12/05"
     },
     {
       "channel": "월급쟁이부자들TV",
@@ -81,56 +88,80 @@
     }
   ],
   "market": {
-    "total_count": 38,
-    "total_districts": 13,
+    "total_count": 98,
+    "total_districts": 21,
     "top5_districts": [
+      [
+        "용산구",
+        {
+          "count": 1,
+          "avg": 395000,
+          "max_price": 395000,
+          "max_name": "용산파크타워(24-0)"
+        }
+      ],
+      [
+        "강남구",
+        {
+          "count": 5,
+          "avg": 289300,
+          "max_price": 660000,
+          "max_name": "신현대9차"
+        }
+      ],
+      [
+        "동작구",
+        {
+          "count": 1,
+          "avg": 167500,
+          "max_price": 167500,
+          "max_name": "보라매자이더포레스트"
+        }
+      ],
+      [
+        "마포구",
+        {
+          "count": 1,
+          "avg": 148500,
+          "max_price": 148500,
+          "max_name": "현대홈타운"
+        }
+      ],
       [
         "송파구",
         {
-          "count": 2,
-          "avg": 190500,
+          "count": 4,
+          "avg": 121625,
           "max_price": 195000,
           "max_name": "송파파인타운7단지"
-        }
-      ],
-      [
-        "중랑구",
-        {
-          "count": 1,
-          "avg": 154000,
-          "max_price": 154000,
-          "max_name": "사가정센트럴아이파크"
-        }
-      ],
-      [
-        "영등포구",
-        {
-          "count": 7,
-          "avg": 113428,
-          "max_price": 296000,
-          "max_name": "은하"
-        }
-      ],
-      [
-        "서초구",
-        {
-          "count": 1,
-          "avg": 110000,
-          "max_price": 110000,
-          "max_name": "프라임"
-        }
-      ],
-      [
-        "성북구",
-        {
-          "count": 3,
-          "avg": 93166,
-          "max_price": 124500,
-          "max_name": "길음동동부센트레빌(1278-0)"
         }
       ]
     ],
     "top5_trades": [
+      {
+        "name": "신현대9차",
+        "dong": "압구정동",
+        "area": 111.38,
+        "price": 660000,
+        "floor": "4",
+        "date": "2026.12.03"
+      },
+      {
+        "name": "용산파크타워(24-0)",
+        "dong": "용산동5가",
+        "area": 149.92,
+        "price": 395000,
+        "floor": "25",
+        "date": "2026.12.02"
+      },
+      {
+        "name": "은마",
+        "dong": "대치동",
+        "area": 84.43,
+        "price": 332000,
+        "floor": "8",
+        "date": "2026.12.02"
+      },
       {
         "name": "은하",
         "dong": "여의도동",
@@ -140,40 +171,16 @@
         "date": "2026.12.01"
       },
       {
-        "name": "송파파인타운7단지",
-        "dong": "장지동",
-        "area": 84.94,
-        "price": 195000,
-        "floor": "8",
-        "date": "2026.12.01"
-      },
-      {
-        "name": "송파시그니처롯데캐슬",
-        "dong": "거여동",
-        "area": 59.98,
-        "price": 186000,
-        "floor": "25",
-        "date": "2026.12.01"
-      },
-      {
-        "name": "사가정센트럴아이파크",
-        "dong": "면목동",
-        "area": 84.87,
-        "price": 154000,
-        "floor": "22",
-        "date": "2026.12.02"
-      },
-      {
-        "name": "양평현대6차",
-        "dong": "양평동3가",
-        "area": 59.98,
-        "price": 142000,
-        "floor": "10",
-        "date": "2026.12.02"
+        "name": "신동아(22)",
+        "dong": "논현동",
+        "area": 84.52,
+        "price": 232000,
+        "floor": "2",
+        "date": "2026.12.03"
       }
     ],
-    "songpa_count": 1,
-    "songpa_avg": 186000
+    "songpa_count": 2,
+    "songpa_avg": 105500
   },
   "signals": [
     "수원 아파트: 보유 11.5년 → 장기보유 구간 진입, 매도 우호적",
