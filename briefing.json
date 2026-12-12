@@ -1,7 +1,35 @@
 {
-  "date": "2026.12.11",
+  "date": "2026.12.12",
   "data_month": "2026년 12월",
   "videos": [
+    {
+      "channel": "부읽남TV",
+      "title": "삼성전자 하이닉스 투자자분들 중국 반도체 이런 상황입니다 [박준영 대표 2부]",
+      "link": "https://www.youtube.com/watch?v=TL3ts8o04TM",
+      "pub_ts": 1797051606.0,
+      "pub_date": "12/12"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "지금 부동산 분위기 묘하다 강남 집값 잡았더니 벌어진 일들 [플팩 강연옥 대표 풀버전]",
+      "link": "https://www.youtube.com/watch?v=E80euONYkP0",
+      "pub_ts": 1797037220.0,
+      "pub_date": "12/12"
+    },
+    {
+      "channel": "월급쟁이부자들TV",
+      "title": "\"서울 부동산이 딜레마에 빠졌다\" 서울 집값에 닥칠 거대한 변화, 지금보다 2년 뒤가 더 걱정되는 이유 (주간머니이슈_부동산편)",
+      "link": "https://www.youtube.com/watch?v=B45dB9E4Soo",
+      "pub_ts": 1797030012.0,
+      "pub_date": "12/11"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "서울 집값 꺾였어요 이제 하락장 시작된 건가요 [망고쌤 1부]",
+      "link": "https://www.youtube.com/watch?v=lIxjrv7KsxU",
+      "pub_ts": 1796986802.0,
+      "pub_date": "12/11"
+    },
     {
       "channel": "월급쟁이부자들TV",
       "title": "강남 10억 하락 보고 마포 급매 기다리신다면 꼭 보세요, 현장은 완전히 다르게 돌아갑니다 | 주간부동산",
@@ -14,20 +42,6 @@
       "title": "GTX 호재 터졌다, 앞으로 부동산 시장에 벌어질 일들",
       "link": "https://www.youtube.com/watch?v=TViI2ON20sM",
       "pub_ts": 1796900436.0,
-      "pub_date": "12/10"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "지방에 월세 살면서 보유한 서울 아파트, 지금 팔아야 할까요? [바이집 상담소]",
-      "link": "https://www.youtube.com/watch?v=GwVyApkhcsc",
-      "pub_ts": 1796889633.0,
-      "pub_date": "12/10"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "강남 집값 다시 오른다? '이때' 되면 대출 규제 또 들어옵니다 [플팩 강연옥 대표]",
-      "link": "https://www.youtube.com/shorts/XgdEnMdXqwQ",
-      "pub_ts": 1796873409.0,
       "pub_date": "12/10"
     },
     {
@@ -78,17 +92,10 @@
       "link": "https://www.youtube.com/watch?v=ubl0vL5npK4",
       "pub_ts": 1795824015.0,
       "pub_date": "11/28"
-    },
-    {
-      "channel": "월급쟁이부자들TV",
-      "title": "\"2027년, 부동산 판도 확 바뀐다\" 앞으로 서울 집값은 '이렇게' 흘러갑니다 (서울대 김경민 교수)",
-      "link": "https://www.youtube.com/watch?v=ZHrqCyf1yYo",
-      "pub_ts": 1795557639.0,
-      "pub_date": "11/24"
     }
   ],
   "market": {
-    "total_count": 286,
+    "total_count": 326,
     "total_districts": 24,
     "top5_districts": [
       [
@@ -103,8 +110,8 @@
       [
         "강남구",
         {
-          "count": 12,
-          "avg": 267875,
+          "count": 13,
+          "avg": 262115,
           "max_price": 660000,
           "max_name": "신현대9차"
         }
@@ -112,8 +119,8 @@
       [
         "송파구",
         {
-          "count": 13,
-          "avg": 182484,
+          "count": 16,
+          "avg": 183518,
           "max_price": 409500,
           "max_name": "주공아파트 5단지"
         }
@@ -171,16 +178,16 @@
         "date": "2026.12.02"
       },
       {
-        "name": "은마",
-        "dong": "대치동",
-        "area": 84.43,
-        "price": 332000,
-        "floor": "8",
-        "date": "2026.12.02"
+        "name": "잠실엘스",
+        "dong": "잠실동",
+        "area": 84.8,
+        "price": 334000,
+        "floor": "5",
+        "date": "2026.12.05"
       }
     ],
-    "songpa_count": 11,
-    "songpa_avg": 190618
+    "songpa_count": 14,
+    "songpa_avg": 190057
   },
   "signals": [
     "수원 아파트: 보유 11.5년 → 장기보유 구간 진입, 매도 우호적",
