@@ -1,12 +1,33 @@
 {
-  "date": "2026.12.12",
+  "date": "2026.12.13",
   "data_month": "2026년 12월",
   "videos": [
     {
       "channel": "부읽남TV",
-      "title": "삼성전자 하이닉스 투자자분들 중국 반도체 이런 상황입니다 [박준영 대표 2부]",
-      "link": "https://www.youtube.com/watch?v=TL3ts8o04TM",
-      "pub_ts": 1797051606.0,
+      "title": "44년 만에 처음 보는 이상현상 집값 결국 '이렇게' 됩니다 [망고쌤]",
+      "link": "https://www.youtube.com/shorts/nczPuWfyI9Y",
+      "pub_ts": 1797150636.0,
+      "pub_date": "12/13"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "한강벨트 집값 더 떨어지길 기다리면 결국 '이렇게' 될 겁니다 [망고쌤]",
+      "link": "https://www.youtube.com/shorts/GLjVo7Webqg",
+      "pub_ts": 1797132624.0,
+      "pub_date": "12/13"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "종부세 1억씩 나와도 집주인들이 집 안 파는 진짜 이유 [망고쌤]",
+      "link": "https://www.youtube.com/shorts/Nm-dAh4CxL4",
+      "pub_ts": 1797114607.0,
+      "pub_date": "12/12"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "\"급하게 판 분들 후회합니다\" 앞으로 집값 이렇게 됩니다 [망고쌤 2부]",
+      "link": "https://www.youtube.com/watch?v=trBIGx47fZ4",
+      "pub_ts": 1797073209.0,
       "pub_date": "12/12"
     },
     {
@@ -36,13 +57,6 @@
       "link": "https://www.youtube.com/watch?v=UEzu-YoLvVQ",
       "pub_ts": 1796979635.0,
       "pub_date": "12/11"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "GTX 호재 터졌다, 앞으로 부동산 시장에 벌어질 일들",
-      "link": "https://www.youtube.com/watch?v=TViI2ON20sM",
-      "pub_ts": 1796900436.0,
-      "pub_date": "12/10"
     },
     {
       "channel": "월급쟁이부자들TV",
@@ -95,7 +109,7 @@
     }
   ],
   "market": {
-    "total_count": 326,
+    "total_count": 322,
     "total_districts": 24,
     "top5_districts": [
       [
