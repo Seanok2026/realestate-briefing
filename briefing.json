@@ -1,12 +1,40 @@
 {
-  "date": "2026.12.13",
+  "date": "2026.12.14",
   "data_month": "2026년 12월",
   "videos": [
+    {
+      "channel": "부읽남TV",
+      "title": "예전 집값 되길 기다리면 영원히 집 못 삽니다 [김효선 위원]",
+      "link": "https://www.youtube.com/shorts/ZgiiINXSMX8",
+      "pub_ts": 1797237039.0,
+      "pub_date": "12/14"
+    },
+    {
+      "channel": "아포유 AforU",
+      "title": "국민들 지갑이 텅텅 비어가는데... 부동산 왜곡 정상화라고?",
+      "link": "https://www.youtube.com/watch?v=0OhWWgOC47c",
+      "pub_ts": 1797206480.0,
+      "pub_date": "12/14"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "은마 아파트도 ↓, 사줄 사람 없다? 내년 서울 집값 난리날 겁니다 [망고쌤 3부]",
+      "link": "https://www.youtube.com/watch?v=u3G0ka8XfgQ",
+      "pub_ts": 1797159604.0,
+      "pub_date": "12/13"
+    },
     {
       "channel": "부읽남TV",
       "title": "44년 만에 처음 보는 이상현상 집값 결국 '이렇게' 됩니다 [망고쌤]",
       "link": "https://www.youtube.com/shorts/nczPuWfyI9Y",
       "pub_ts": 1797150636.0,
+      "pub_date": "12/13"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "“전세계 에너지 판 뒤집혔다”, 초대형 한국기업 탄생한다 [권효재 대표 2부]",
+      "link": "https://www.youtube.com/watch?v=KEsSHnChWEg",
+      "pub_ts": 1797138039.0,
       "pub_date": "12/13"
     },
     {
@@ -31,24 +59,10 @@
       "pub_date": "12/12"
     },
     {
-      "channel": "부읽남TV",
-      "title": "지금 부동산 분위기 묘하다 강남 집값 잡았더니 벌어진 일들 [플팩 강연옥 대표 풀버전]",
-      "link": "https://www.youtube.com/watch?v=E80euONYkP0",
-      "pub_ts": 1797037220.0,
-      "pub_date": "12/12"
-    },
-    {
       "channel": "월급쟁이부자들TV",
       "title": "\"서울 부동산이 딜레마에 빠졌다\" 서울 집값에 닥칠 거대한 변화, 지금보다 2년 뒤가 더 걱정되는 이유 (주간머니이슈_부동산편)",
       "link": "https://www.youtube.com/watch?v=B45dB9E4Soo",
       "pub_ts": 1797030012.0,
-      "pub_date": "12/11"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "서울 집값 꺾였어요 이제 하락장 시작된 건가요 [망고쌤 1부]",
-      "link": "https://www.youtube.com/watch?v=lIxjrv7KsxU",
-      "pub_ts": 1796986802.0,
       "pub_date": "12/11"
     },
     {
@@ -92,35 +106,12 @@
       "link": "https://www.youtube.com/watch?v=KwqhX9UrNOA",
       "pub_ts": 1796162439.0,
       "pub_date": "12/01"
-    },
-    {
-      "channel": "월급쟁이부자들TV",
-      "title": "서울 떠나 경기도로 떠나는 사람들 40% 급증했다. 인구 이동이 부동산 시장에 미칠 영향은? (구해줘월부 기사)",
-      "link": "https://www.youtube.com/watch?v=2AWbzoskEd8",
-      "pub_ts": 1795989615.0,
-      "pub_date": "11/29"
-    },
-    {
-      "channel": "월급쟁이부자들TV",
-      "title": "\"금리 인상, 집값은 비상\" 결국 분위기 더 싸해진 서울 부동산 상황, 앞으로 이렇게 흘러갑니다 (주간머니이슈_부동산편)",
-      "link": "https://www.youtube.com/watch?v=ubl0vL5npK4",
-      "pub_ts": 1795824015.0,
-      "pub_date": "11/28"
     }
   ],
   "market": {
-    "total_count": 322,
-    "total_districts": 24,
+    "total_count": 276,
+    "total_districts": 21,
     "top5_districts": [
-      [
-        "용산구",
-        {
-          "count": 2,
-          "avg": 315500,
-          "max_price": 395000,
-          "max_name": "용산파크타워(24-0)"
-        }
-      ],
       [
         "강남구",
         {
@@ -156,6 +147,15 @@
           "max_price": 242500,
           "max_name": "옥수파크힐스101동~116동"
         }
+      ],
+      [
+        "중구",
+        {
+          "count": 1,
+          "avg": 154000,
+          "max_price": 154000,
+          "max_name": "삼성"
+        }
       ]
     ],
     "top5_trades": [
@@ -184,20 +184,20 @@
         "date": "2026.12.01"
       },
       {
-        "name": "용산파크타워(24-0)",
-        "dong": "용산동5가",
-        "area": 149.92,
-        "price": 395000,
-        "floor": "25",
-        "date": "2026.12.02"
-      },
-      {
         "name": "잠실엘스",
         "dong": "잠실동",
         "area": 84.8,
         "price": 334000,
         "floor": "5",
         "date": "2026.12.05"
+      },
+      {
+        "name": "은마",
+        "dong": "대치동",
+        "area": 84.43,
+        "price": 332000,
+        "floor": "8",
+        "date": "2026.12.02"
       }
     ],
     "songpa_count": 14,
