@@ -1,12 +1,47 @@
 {
-  "date": "2026.12.14",
-  "data_month": "2026년 12월",
+  "date": "2026.12.15",
+  "data_month": "2026년 11월",
   "videos": [
+    {
+      "channel": "부읽남TV",
+      "title": "\"지금은 하락의 시작입니다\" 집값 결국 이렇게 됩니다 [김효선 위원]",
+      "link": "https://www.youtube.com/shorts/BCv3k1ES_Gw",
+      "pub_ts": 1797323405.0,
+      "pub_date": "12/15"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "전세 만기 돌아오면 같은 보증금으론 거의 못 삽니다 [김효선 위원]",
+      "link": "https://www.youtube.com/shorts/sze0sH7XtCk",
+      "pub_ts": 1797305412.0,
+      "pub_date": "12/15"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "대출 최대로 받아 올인해 집 사면 집값 내릴 때 지옥이 시작됩니다 [김효선 위원]",
+      "link": "https://www.youtube.com/shorts/tcZdptJ2MW4",
+      "pub_ts": 1797287437.0,
+      "pub_date": "12/14"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "외곽 아파트까지 번질 겁니다 수도권 집값 이제 이렇게 됩니다 [망고쌤 4부]",
+      "link": "https://www.youtube.com/watch?v=MYzOY1A3Twg",
+      "pub_ts": 1797242415.0,
+      "pub_date": "12/14"
+    },
     {
       "channel": "부읽남TV",
       "title": "예전 집값 되길 기다리면 영원히 집 못 삽니다 [김효선 위원]",
       "link": "https://www.youtube.com/shorts/ZgiiINXSMX8",
       "pub_ts": 1797237039.0,
+      "pub_date": "12/14"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "\"전세계 에너지 판 뒤집혔다\" 초대형 한국기업 탄생한다 [권효재 대표 풀버전]",
+      "link": "https://www.youtube.com/watch?v=wVIpYmXUNVM",
+      "pub_ts": 1797235201.0,
       "pub_date": "12/14"
     },
     {
@@ -22,41 +57,6 @@
       "link": "https://www.youtube.com/watch?v=u3G0ka8XfgQ",
       "pub_ts": 1797159604.0,
       "pub_date": "12/13"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "44년 만에 처음 보는 이상현상 집값 결국 '이렇게' 됩니다 [망고쌤]",
-      "link": "https://www.youtube.com/shorts/nczPuWfyI9Y",
-      "pub_ts": 1797150636.0,
-      "pub_date": "12/13"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "“전세계 에너지 판 뒤집혔다”, 초대형 한국기업 탄생한다 [권효재 대표 2부]",
-      "link": "https://www.youtube.com/watch?v=KEsSHnChWEg",
-      "pub_ts": 1797138039.0,
-      "pub_date": "12/13"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "한강벨트 집값 더 떨어지길 기다리면 결국 '이렇게' 될 겁니다 [망고쌤]",
-      "link": "https://www.youtube.com/shorts/GLjVo7Webqg",
-      "pub_ts": 1797132624.0,
-      "pub_date": "12/13"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "종부세 1억씩 나와도 집주인들이 집 안 파는 진짜 이유 [망고쌤]",
-      "link": "https://www.youtube.com/shorts/Nm-dAh4CxL4",
-      "pub_ts": 1797114607.0,
-      "pub_date": "12/12"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "\"급하게 판 분들 후회합니다\" 앞으로 집값 이렇게 됩니다 [망고쌤 2부]",
-      "link": "https://www.youtube.com/watch?v=trBIGx47fZ4",
-      "pub_ts": 1797073209.0,
-      "pub_date": "12/12"
     },
     {
       "channel": "월급쟁이부자들TV",
@@ -108,101 +108,7 @@
       "pub_date": "12/01"
     }
   ],
-  "market": {
-    "total_count": 276,
-    "total_districts": 21,
-    "top5_districts": [
-      [
-        "강남구",
-        {
-          "count": 13,
-          "avg": 262115,
-          "max_price": 660000,
-          "max_name": "신현대9차"
-        }
-      ],
-      [
-        "송파구",
-        {
-          "count": 16,
-          "avg": 183518,
-          "max_price": 409500,
-          "max_name": "주공아파트 5단지"
-        }
-      ],
-      [
-        "동작구",
-        {
-          "count": 3,
-          "avg": 178000,
-          "max_price": 226000,
-          "max_name": "이수푸르지오더프레티움"
-        }
-      ],
-      [
-        "성동구",
-        {
-          "count": 3,
-          "avg": 169833,
-          "max_price": 242500,
-          "max_name": "옥수파크힐스101동~116동"
-        }
-      ],
-      [
-        "중구",
-        {
-          "count": 1,
-          "avg": 154000,
-          "max_price": 154000,
-          "max_name": "삼성"
-        }
-      ]
-    ],
-    "top5_trades": [
-      {
-        "name": "신현대9차",
-        "dong": "압구정동",
-        "area": 111.38,
-        "price": 660000,
-        "floor": "4",
-        "date": "2026.12.03"
-      },
-      {
-        "name": "한보미도맨션1",
-        "dong": "대치동",
-        "area": 191.07,
-        "price": 580000,
-        "floor": "11",
-        "date": "2026.12.08"
-      },
-      {
-        "name": "주공아파트 5단지",
-        "dong": "잠실동",
-        "area": 82.61,
-        "price": 409500,
-        "floor": "12",
-        "date": "2026.12.01"
-      },
-      {
-        "name": "잠실엘스",
-        "dong": "잠실동",
-        "area": 84.8,
-        "price": 334000,
-        "floor": "5",
-        "date": "2026.12.05"
-      },
-      {
-        "name": "은마",
-        "dong": "대치동",
-        "area": 84.43,
-        "price": 332000,
-        "floor": "8",
-        "date": "2026.12.02"
-      }
-    ],
-    "songpa_count": 14,
-    "songpa_avg": 190057
-  },
+  "market": {},
   "signals": [
     "수원 아파트: 보유 11.5년 → 장기보유 구간 진입, 매도 우호적",
     "송도 오피스텔: 보유 9.5년 → 장기보유공제 누적 중",
