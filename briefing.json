@@ -1,7 +1,35 @@
 {
-  "date": "2026.12.15",
-  "data_month": "2026년 11월",
+  "date": "2026.12.16",
+  "data_month": "2026년 12월",
   "videos": [
+    {
+      "channel": "월급쟁이부자들TV",
+      "title": "만약, 투자 시장이 내 친구라면? ➜ 변덕스러운 시장 상황에 당황하지 않는 방법! #비트코인 #주식투자 #직장인재테크",
+      "link": "https://www.youtube.com/shorts/Y8xuei1VHgM",
+      "pub_ts": 1797411636.0,
+      "pub_date": "12/16"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "이번 상승장 끝물에는, 4~5억 집값 결국 이렇게 됩니다 [망고쌤]",
+      "link": "https://www.youtube.com/shorts/Dtz_3jGtOyI",
+      "pub_ts": 1797409832.0,
+      "pub_date": "12/16"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "\"급하게 판 분들 후회합니다\" 앞으로 집값 이렇게 됩니다 [망고쌤 풀버전]",
+      "link": "https://www.youtube.com/watch?v=b7L_HrmmFkE",
+      "pub_ts": 1797408013.0,
+      "pub_date": "12/16"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "집 안 사고 전세로 10년 살면 결국 '이렇게' 됩니다 [망고쌤]",
+      "link": "https://www.youtube.com/shorts/jpbfn6vz0vI",
+      "pub_ts": 1797373813.0,
+      "pub_date": "12/15"
+    },
     {
       "channel": "부읽남TV",
       "title": "\"지금은 하락의 시작입니다\" 집값 결국 이렇게 됩니다 [김효선 위원]",
@@ -31,32 +59,11 @@
       "pub_date": "12/14"
     },
     {
-      "channel": "부읽남TV",
-      "title": "예전 집값 되길 기다리면 영원히 집 못 삽니다 [김효선 위원]",
-      "link": "https://www.youtube.com/shorts/ZgiiINXSMX8",
-      "pub_ts": 1797237039.0,
-      "pub_date": "12/14"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "\"전세계 에너지 판 뒤집혔다\" 초대형 한국기업 탄생한다 [권효재 대표 풀버전]",
-      "link": "https://www.youtube.com/watch?v=wVIpYmXUNVM",
-      "pub_ts": 1797235201.0,
-      "pub_date": "12/14"
-    },
-    {
       "channel": "아포유 AforU",
       "title": "국민들 지갑이 텅텅 비어가는데... 부동산 왜곡 정상화라고?",
       "link": "https://www.youtube.com/watch?v=0OhWWgOC47c",
       "pub_ts": 1797206480.0,
       "pub_date": "12/14"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "은마 아파트도 ↓, 사줄 사람 없다? 내년 서울 집값 난리날 겁니다 [망고쌤 3부]",
-      "link": "https://www.youtube.com/watch?v=u3G0ka8XfgQ",
-      "pub_ts": 1797159604.0,
-      "pub_date": "12/13"
     },
     {
       "channel": "월급쟁이부자들TV",
@@ -99,16 +106,103 @@
       "link": "https://www.youtube.com/watch?v=5h4JGTfdaLM",
       "pub_ts": 1796248806.0,
       "pub_date": "12/02"
-    },
-    {
-      "channel": "월급쟁이부자들TV",
-      "title": "\"내년에는 이 지역을 보셔야 해요\" 2027년 대서울 역삼각권과 지금 당장 확인해야 할 미래 유망 입지 (서울대 김경민 교수)",
-      "link": "https://www.youtube.com/watch?v=KwqhX9UrNOA",
-      "pub_ts": 1796162439.0,
-      "pub_date": "12/01"
     }
   ],
-  "market": {},
+  "market": {
+    "total_count": 464,
+    "total_districts": 19,
+    "top5_districts": [
+      [
+        "강남구",
+        {
+          "count": 17,
+          "avg": 278788,
+          "max_price": 840000,
+          "max_name": "한양4"
+        }
+      ],
+      [
+        "용산구",
+        {
+          "count": 4,
+          "avg": 234500,
+          "max_price": 395000,
+          "max_name": "용산파크타워(24-0)"
+        }
+      ],
+      [
+        "성동구",
+        {
+          "count": 5,
+          "avg": 168300,
+          "max_price": 242500,
+          "max_name": "옥수파크힐스101동~116동"
+        }
+      ],
+      [
+        "서초구",
+        {
+          "count": 8,
+          "avg": 136937,
+          "max_price": 223000,
+          "max_name": "신반포27"
+        }
+      ],
+      [
+        "강동구",
+        {
+          "count": 12,
+          "avg": 117666,
+          "max_price": 219000,
+          "max_name": "고덕아르테온"
+        }
+      ]
+    ],
+    "top5_trades": [
+      {
+        "name": "한양4",
+        "dong": "압구정동",
+        "area": 208.65,
+        "price": 840000,
+        "floor": "13",
+        "date": "2026.12.15"
+      },
+      {
+        "name": "신현대9차",
+        "dong": "압구정동",
+        "area": 111.38,
+        "price": 660000,
+        "floor": "4",
+        "date": "2026.12.03"
+      },
+      {
+        "name": "한보미도맨션1",
+        "dong": "대치동",
+        "area": 191.07,
+        "price": 580000,
+        "floor": "11",
+        "date": "2026.12.08"
+      },
+      {
+        "name": "용산파크타워(24-0)",
+        "dong": "용산동5가",
+        "area": 149.92,
+        "price": 395000,
+        "floor": "25",
+        "date": "2026.12.02"
+      },
+      {
+        "name": "대우트럼프월드Ⅰ",
+        "dong": "여의도동",
+        "area": 178.5,
+        "price": 388000,
+        "floor": "8",
+        "date": "2026.12.07"
+      }
+    ],
+    "songpa_count": 0,
+    "songpa_avg": 0
+  },
   "signals": [
     "수원 아파트: 보유 11.5년 → 장기보유 구간 진입, 매도 우호적",
     "송도 오피스텔: 보유 9.5년 → 장기보유공제 누적 중",
