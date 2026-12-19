@@ -1,7 +1,21 @@
 {
-  "date": "2026.12.18",
+  "date": "2026.12.19",
   "data_month": "2026년 12월",
   "videos": [
+    {
+      "channel": "월급쟁이부자들TV",
+      "title": "\"2027년, 부동산 판도 확 바뀝니다\" 내년 서울 집값 전망부터 앞으로 주목해야 할 수도권 유망 지역까지 (서울대 김경민 교수 · 풀버전)",
+      "link": "https://www.youtube.com/watch?v=r59BBOXyjM0",
+      "pub_ts": 1797634821.0,
+      "pub_date": "12/18"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "금리 4~5%인 지금 말고 집은 이럴 때 사야 합니다 [마경환 대표]",
+      "link": "https://www.youtube.com/shorts/j2-soV7FiO8",
+      "pub_ts": 1797564600.0,
+      "pub_date": "12/18"
+    },
     {
       "channel": "아포유 AforU",
       "title": "전세계 증시가 산타를 기다리는데... 말아먹는 이재명...",
@@ -38,38 +52,10 @@
       "pub_date": "12/17"
     },
     {
-      "channel": "부읽남TV",
-      "title": "압구정 현대 팔고 나온 부자들이 부동산 다시 안 사는 진짜 이유 [마경환 대표]",
-      "link": "https://www.youtube.com/shorts/Y9vowxhu644",
-      "pub_ts": 1797460213.0,
-      "pub_date": "12/16"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "신혼부부 생존 매수 시작됐다, 앞으로 집값 이렇게 됩니다",
-      "link": "https://www.youtube.com/watch?v=qsGpw25_lYQ",
-      "pub_ts": 1797418826.0,
-      "pub_date": "12/16"
-    },
-    {
       "channel": "월급쟁이부자들TV",
       "title": "만약, 투자 시장이 내 친구라면? ➜ 변덕스러운 시장 상황에 당황하지 않는 방법! #비트코인 #주식투자 #직장인재테크",
       "link": "https://www.youtube.com/shorts/Y8xuei1VHgM",
       "pub_ts": 1797411636.0,
-      "pub_date": "12/16"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "이번 상승장 끝물에는, 4~5억 집값 결국 이렇게 됩니다 [망고쌤]",
-      "link": "https://www.youtube.com/shorts/Dtz_3jGtOyI",
-      "pub_ts": 1797409832.0,
-      "pub_date": "12/16"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "\"급하게 판 분들 후회합니다\" 앞으로 집값 이렇게 됩니다 [망고쌤 풀버전]",
-      "link": "https://www.youtube.com/watch?v=b7L_HrmmFkE",
-      "pub_ts": 1797408013.0,
       "pub_date": "12/16"
     },
     {
@@ -106,55 +92,62 @@
       "link": "https://www.youtube.com/watch?v=nUWMr81cPAM",
       "pub_ts": 1796425235.0,
       "pub_date": "12/04"
+    },
+    {
+      "channel": "월급쟁이부자들TV",
+      "title": "매수자가 사라진 송파, 촬영 중 부동산 사장님이 먼저 전화했습니다 |주간부동산",
+      "link": "https://www.youtube.com/watch?v=n8nuBK5Bz2k",
+      "pub_ts": 1796374817.0,
+      "pub_date": "12/04"
     }
   ],
   "market": {
-    "total_count": 639,
-    "total_districts": 21,
+    "total_count": 599,
+    "total_districts": 20,
     "top5_districts": [
       [
         "강남구",
         {
-          "count": 21,
-          "avg": 303780,
+          "count": 23,
+          "avg": 302930,
           "max_price": 840000,
           "max_name": "한양4"
         }
       ],
       [
-        "용산구",
+        "송파구",
         {
-          "count": 4,
-          "avg": 234500,
-          "max_price": 395000,
-          "max_name": "용산파크타워(24-0)"
+          "count": 43,
+          "avg": 190404,
+          "max_price": 409500,
+          "max_name": "주공아파트 5단지"
         }
       ],
       [
-        "송파구",
+        "성동구",
         {
-          "count": 40,
-          "avg": 197920,
-          "max_price": 409500,
-          "max_name": "주공아파트 5단지"
+          "count": 7,
+          "avg": 185000,
+          "max_price": 242500,
+          "max_name": "옥수파크힐스101동~116동"
         }
       ],
       [
         "서초구",
         {
           "count": 100,
-          "avg": 182163,
+          "avg": 180808,
           "max_price": 260000,
           "max_name": "방배그랑자이"
         }
       ],
       [
-        "성동구",
+        "동작구",
         {
-          "count": 6,
-          "avg": 177750,
-          "max_price": 242500,
-          "max_name": "옥수파크힐스101동~116동"
+          "count": 14,
+          "avg": 169850,
+          "max_price": 226000,
+          "max_name": "이수푸르지오더프레티움"
         }
       ]
     ],
@@ -200,8 +193,8 @@
         "date": "2026.12.17"
       }
     ],
-    "songpa_count": 30,
-    "songpa_avg": 212543
+    "songpa_count": 33,
+    "songpa_avg": 201421
   },
   "signals": [
     "수원 아파트: 보유 11.5년 → 장기보유 구간 진입, 매도 우호적",
