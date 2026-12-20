@@ -1,5 +1,5 @@
 {
-  "date": "2026.12.19",
+  "date": "2026.12.20",
   "data_month": "2026년 12월",
   "videos": [
     {
@@ -28,20 +28,6 @@
       "title": "'킹달러'가 돌아왔다! 금도 은도 비트코인도 떨어지는데, 지금 전세계 돈이 향하는 곳은 따로 있습니다 [주간머니이슈 · 경제]",
       "link": "https://www.youtube.com/watch?v=xLuJvdAFrL8",
       "pub_ts": 1797544833.0,
-      "pub_date": "12/17"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "전월세 대책 연내 나온다, 앞으로 부동산 시장에 벌어질 일들",
-      "link": "https://www.youtube.com/watch?v=HGdso7_AuxM",
-      "pub_ts": 1797505214.0,
-      "pub_date": "12/17"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "\"분양권 잔금 치를 돈이 없어요\" 저희 이제 어떻게 해야 하나요 [바이집 상담소]",
-      "link": "https://www.youtube.com/watch?v=qEyAYLRXIas",
-      "pub_ts": 1797495296.0,
       "pub_date": "12/17"
     },
     {
@@ -102,8 +88,8 @@
     }
   ],
   "market": {
-    "total_count": 599,
-    "total_districts": 20,
+    "total_count": 591,
+    "total_districts": 21,
     "top5_districts": [
       [
         "강남구",
@@ -115,12 +101,12 @@
         }
       ],
       [
-        "송파구",
+        "용산구",
         {
-          "count": 43,
-          "avg": 190404,
-          "max_price": 409500,
-          "max_name": "주공아파트 5단지"
+          "count": 4,
+          "avg": 234500,
+          "max_price": 395000,
+          "max_name": "용산파크타워(24-0)"
         }
       ],
       [
@@ -193,8 +179,8 @@
         "date": "2026.12.17"
       }
     ],
-    "songpa_count": 33,
-    "songpa_avg": 201421
+    "songpa_count": 0,
+    "songpa_avg": 0
   },
   "signals": [
     "수원 아파트: 보유 11.5년 → 장기보유 구간 진입, 매도 우호적",
