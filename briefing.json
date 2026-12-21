@@ -1,19 +1,33 @@
 {
-  "date": "2026.12.20",
-  "data_month": "2026년 12월",
+  "date": "2026.12.21",
+  "data_month": "2026년 11월",
   "videos": [
+    {
+      "channel": "월급쟁이부자들TV",
+      "title": "\"서울 전역 아파트에서 이미 급매 나오기 시작했다\" 결국 확정된 세제개편, 2027년 서울아파트 급매 늘어날까? (구해줘월부 기사)",
+      "link": "https://www.youtube.com/watch?v=QY8_PnXw1Jw",
+      "pub_ts": 1797804020.0,
+      "pub_date": "12/20"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "서울 집값 꺾였습니다, 이제 하락장 시작된 건가요 [윤지해 평론가 1부]",
+      "link": "https://www.youtube.com/watch?v=_o1aoIbK5aI",
+      "pub_ts": 1797764420.0,
+      "pub_date": "12/20"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "또 금리 올린 미국, 앞으로 한국에 벌어질 일들 [빈센트 위원 2부]",
+      "link": "https://www.youtube.com/watch?v=W-3j23i3NPk",
+      "pub_ts": 1797753613.0,
+      "pub_date": "12/20"
+    },
     {
       "channel": "월급쟁이부자들TV",
       "title": "\"2027년, 부동산 판도 확 바뀝니다\" 내년 서울 집값 전망부터 앞으로 주목해야 할 수도권 유망 지역까지 (서울대 김경민 교수 · 풀버전)",
       "link": "https://www.youtube.com/watch?v=r59BBOXyjM0",
       "pub_ts": 1797634821.0,
-      "pub_date": "12/18"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "금리 4~5%인 지금 말고 집은 이럴 때 사야 합니다 [마경환 대표]",
-      "link": "https://www.youtube.com/shorts/j2-soV7FiO8",
-      "pub_ts": 1797564600.0,
       "pub_date": "12/18"
     },
     {
@@ -87,101 +101,7 @@
       "pub_date": "12/04"
     }
   ],
-  "market": {
-    "total_count": 591,
-    "total_districts": 21,
-    "top5_districts": [
-      [
-        "강남구",
-        {
-          "count": 23,
-          "avg": 302930,
-          "max_price": 840000,
-          "max_name": "한양4"
-        }
-      ],
-      [
-        "용산구",
-        {
-          "count": 4,
-          "avg": 234500,
-          "max_price": 395000,
-          "max_name": "용산파크타워(24-0)"
-        }
-      ],
-      [
-        "성동구",
-        {
-          "count": 7,
-          "avg": 185000,
-          "max_price": 242500,
-          "max_name": "옥수파크힐스101동~116동"
-        }
-      ],
-      [
-        "서초구",
-        {
-          "count": 100,
-          "avg": 180808,
-          "max_price": 260000,
-          "max_name": "방배그랑자이"
-        }
-      ],
-      [
-        "동작구",
-        {
-          "count": 14,
-          "avg": 169850,
-          "max_price": 226000,
-          "max_name": "이수푸르지오더프레티움"
-        }
-      ]
-    ],
-    "top5_trades": [
-      {
-        "name": "한양4",
-        "dong": "압구정동",
-        "area": 208.65,
-        "price": 840000,
-        "floor": "13",
-        "date": "2026.12.15"
-      },
-      {
-        "name": "현대8차(성수현대:91~95동)",
-        "dong": "압구정동",
-        "area": 163.67,
-        "price": 675000,
-        "floor": "12",
-        "date": "2026.12.12"
-      },
-      {
-        "name": "신현대9차",
-        "dong": "압구정동",
-        "area": 111.38,
-        "price": 660000,
-        "floor": "4",
-        "date": "2026.12.03"
-      },
-      {
-        "name": "한보미도맨션1",
-        "dong": "대치동",
-        "area": 191.07,
-        "price": 580000,
-        "floor": "11",
-        "date": "2026.12.08"
-      },
-      {
-        "name": "미성2차",
-        "dong": "압구정동",
-        "area": 118.63,
-        "price": 475000,
-        "floor": "9",
-        "date": "2026.12.17"
-      }
-    ],
-    "songpa_count": 0,
-    "songpa_avg": 0
-  },
+  "market": {},
   "signals": [
     "수원 아파트: 보유 11.5년 → 장기보유 구간 진입, 매도 우호적",
     "송도 오피스텔: 보유 9.5년 → 장기보유공제 누적 중",
