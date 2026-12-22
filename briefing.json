@@ -1,7 +1,35 @@
 {
-  "date": "2026.12.21",
+  "date": "2026.12.22",
   "data_month": "2026년 11월",
   "videos": [
+    {
+      "channel": "아포유 AforU",
+      "title": "이재명의 모교 중앙대 조차... 이어 부산대, 연세대... 그리고 오늘은 서울대!!!",
+      "link": "https://www.youtube.com/watch?v=1DkXsxiRDXU",
+      "pub_ts": 1797896225.0,
+      "pub_date": "12/21"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "반포 미분양 때 집 산 서민들이 결국 밀려나는 진짜 이유 [윤지해 평론가]",
+      "link": "https://www.youtube.com/shorts/Xeh5J2kHf68",
+      "pub_ts": 1797895801.0,
+      "pub_date": "12/21"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "지금 부동산 분위기 묘하다, 강남 집값 잡았더니 벌어진 일들 [윤지해 평론가 2부]",
+      "link": "https://www.youtube.com/watch?v=1UHxF5GjrE0",
+      "pub_ts": 1797850822.0,
+      "pub_date": "12/21"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "미국이 금리 올린 지금, 절대 하면 안되는 행동 [손진석 기자 1부]",
+      "link": "https://www.youtube.com/watch?v=1-uqm9Z1ehQ",
+      "pub_ts": 1797847213.0,
+      "pub_date": "12/21"
+    },
     {
       "channel": "월급쟁이부자들TV",
       "title": "\"서울 전역 아파트에서 이미 급매 나오기 시작했다\" 결국 확정된 세제개편, 2027년 서울아파트 급매 늘어날까? (구해줘월부 기사)",
@@ -78,27 +106,6 @@
       "link": "https://www.youtube.com/watch?v=UEzu-YoLvVQ",
       "pub_ts": 1796979635.0,
       "pub_date": "12/11"
-    },
-    {
-      "channel": "월급쟁이부자들TV",
-      "title": "\"요즘 핫한 부동산 이슈 5가지\" 2027년 더 무서워질 부동산 시장 전망과 앞으로 주목해야 하는 사실들 (서울대 김경민 교수)",
-      "link": "https://www.youtube.com/watch?v=kX_mYHVqOBo",
-      "pub_ts": 1796680836.0,
-      "pub_date": "12/07"
-    },
-    {
-      "channel": "월급쟁이부자들TV",
-      "title": "\"한쪽은 급매, 한쪽은 전세난\" 지금 서울 부동산 시장에서 벌어지고 있는 일 (주간머니이슈_부동산편)",
-      "link": "https://www.youtube.com/watch?v=nUWMr81cPAM",
-      "pub_ts": 1796425235.0,
-      "pub_date": "12/04"
-    },
-    {
-      "channel": "월급쟁이부자들TV",
-      "title": "매수자가 사라진 송파, 촬영 중 부동산 사장님이 먼저 전화했습니다 |주간부동산",
-      "link": "https://www.youtube.com/watch?v=n8nuBK5Bz2k",
-      "pub_ts": 1796374817.0,
-      "pub_date": "12/04"
     }
   ],
   "market": {},
