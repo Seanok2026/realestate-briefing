@@ -1,43 +1,140 @@
 {
-  "date": "2026.12.29",
+  "date": "2026.12.30",
   "data_month": "2026년 12월",
-  "videos": [],
+  "videos": [
+    {
+      "channel": "부읽남TV",
+      "title": "\"전세 매물 사라진다\" 서울 집값 이렇게 됩니다 [고종완 원장]",
+      "link": "https://www.youtube.com/shorts/sH77WNr9e9U",
+      "pub_ts": 1798594232.0,
+      "pub_date": "12/30"
+    },
+    {
+      "channel": "월급쟁이부자들TV",
+      "title": "강남·마포 거래 절벽인데 정반대 상황… 12억 신고가부터 6억 실수요까지 몰린 ‘이 지역’ 현장 ㅣ 주간부동산",
+      "link": "https://www.youtube.com/watch?v=drPYzCRbcls",
+      "pub_ts": 1798583452.0,
+      "pub_date": "12/29"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "내년 경기도 집값 난리 날 거예요, 서울에서 밀려나는 수요 본격화 [고종완 원장 3부]",
+      "link": "https://www.youtube.com/watch?v=Uc6inkFieG0",
+      "pub_ts": 1798534807.0,
+      "pub_date": "12/29"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "금리 오르면 노도강 집주인들이 강남보다 더 위험한 진짜 이유 [박원갑 수석전문위원]",
+      "link": "https://www.youtube.com/shorts/xY1kP6jfjpQ",
+      "pub_ts": 1798518634.0,
+      "pub_date": "12/29"
+    },
+    {
+      "channel": "월급쟁이부자들TV",
+      "title": "\"왜 이런 대책까지 나왔을까요?\" 심각해지는 서울 전세난과 내년 부동산 시장의 향방, 2027년 서울 집값은 어떻게 될까? [주간머니이슈 · 부동산]",
+      "link": "https://www.youtube.com/watch?v=BTIMuMyQx-0",
+      "pub_ts": 1798513212.0,
+      "pub_date": "12/29"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "10억 아파트 다들 안 사고 기다리면 결국 '이렇게' 됩니다 [박원갑 수석전문위원]",
+      "link": "https://www.youtube.com/shorts/izc1rcV4CFQ",
+      "pub_ts": 1798507825.0,
+      "pub_date": "12/29"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "분위기 이상해진 부동산 시장, 27년 집값 정말 무서울 겁니다 [고종완 원장 2부]",
+      "link": "https://www.youtube.com/watch?v=0MxLTYKl0MQ",
+      "pub_ts": 1798455605.0,
+      "pub_date": "12/28"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "지금 집값 너무 비싼 거 아닌가요? 기다렸다 집 사도 괜찮을까요 [나무좋아 4부]",
+      "link": "https://www.youtube.com/watch?v=aRiGmLnCA04",
+      "pub_ts": 1798448410.0,
+      "pub_date": "12/28"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "경기 외곽까지 번질 겁니다, 수도권 집값 이제 이렇게 됩니다 [김사부 4부]",
+      "link": "https://www.youtube.com/watch?v=h9deSAsj-2Q",
+      "pub_ts": 1798444838.0,
+      "pub_date": "12/28"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "10억 집 전세가 6억 5천 되면 결국 '이렇게' 될 겁니다 [고종완 원장]",
+      "link": "https://www.youtube.com/shorts/YFPclZtiKK0",
+      "pub_ts": 1798443024.0,
+      "pub_date": "12/28"
+    },
+    {
+      "channel": "월급쟁이부자들TV",
+      "title": "2027년 서울 부동산 시장, 앞으로 미래의 집값을 결정하는 새로운 기준 한 가지!",
+      "link": "https://www.youtube.com/shorts/Hhe7EDrpcFk",
+      "pub_ts": 1798329622.0,
+      "pub_date": "12/27"
+    },
+    {
+      "channel": "월급쟁이부자들TV",
+      "title": "부동산 사이클의 진실? 상승과 하락이 반복되는 진짜 이유 (김경민 교수)",
+      "link": "https://www.youtube.com/shorts/1Xdg8ykEJlg",
+      "pub_ts": 1798243224.0,
+      "pub_date": "12/26"
+    },
+    {
+      "channel": "월급쟁이부자들TV",
+      "title": "\"결국 수도권까지 급매 나오기 시작했다\" 점점 마음 급해지는 집주인들 l 주간부동산",
+      "link": "https://www.youtube.com/watch?v=aOjswXniJU4",
+      "pub_ts": 1797976839.0,
+      "pub_date": "12/22"
+    },
+    {
+      "channel": "아포유 AforU",
+      "title": "이재명의 모교 중앙대 조차... 이어 부산대, 연세대... 그리고 오늘은 서울대!!!",
+      "link": "https://www.youtube.com/watch?v=1DkXsxiRDXU",
+      "pub_ts": 1797896225.0,
+      "pub_date": "12/21"
+    },
+    {
+      "channel": "월급쟁이부자들TV",
+      "title": "\"서울 전역 아파트에서 이미 급매 나오기 시작했다\" 결국 확정된 세제개편, 2027년 서울아파트 급매 늘어날까? (구해줘월부 기사)",
+      "link": "https://www.youtube.com/watch?v=QY8_PnXw1Jw",
+      "pub_ts": 1797804020.0,
+      "pub_date": "12/20"
+    }
+  ],
   "market": {
-    "total_count": 1169,
-    "total_districts": 21,
+    "total_count": 1394,
+    "total_districts": 22,
     "top5_districts": [
       [
         "강남구",
         {
-          "count": 47,
-          "avg": 253493,
-          "max_price": 840000,
-          "max_name": "한양4"
+          "count": 56,
+          "avg": 274653,
+          "max_price": 1950000,
+          "max_name": "PH129"
         }
       ],
       [
         "용산구",
         {
-          "count": 12,
-          "avg": 224458,
+          "count": 13,
+          "avg": 230115,
           "max_price": 395000,
           "max_name": "용산파크타워(24-0)"
         }
       ],
       [
-        "송파구",
-        {
-          "count": 63,
-          "avg": 184715,
-          "max_price": 409500,
-          "max_name": "주공아파트 5단지"
-        }
-      ],
-      [
         "성동구",
         {
-          "count": 15,
-          "avg": 179280,
+          "count": 16,
+          "avg": 178200,
           "max_price": 320000,
           "max_name": "트리마제"
         }
@@ -45,14 +142,31 @@
       [
         "동작구",
         {
-          "count": 28,
-          "avg": 156253,
+          "count": 29,
+          "avg": 156858,
           "max_price": 226000,
           "max_name": "이수푸르지오더프레티움"
+        }
+      ],
+      [
+        "강동구",
+        {
+          "count": 53,
+          "avg": 128324,
+          "max_price": 505000,
+          "max_name": "올림픽파크포레온"
         }
       ]
     ],
     "top5_trades": [
+      {
+        "name": "PH129",
+        "dong": "청담동",
+        "area": 273.96,
+        "price": 1950000,
+        "floor": "14",
+        "date": "2026.12.28"
+      },
       {
         "name": "한양4",
         "dong": "압구정동",
@@ -84,18 +198,10 @@
         "price": 580000,
         "floor": "11",
         "date": "2026.12.08"
-      },
-      {
-        "name": "올림픽파크포레온",
-        "dong": "둔촌동",
-        "area": 144.96,
-        "price": 505000,
-        "floor": "31",
-        "date": "2026.12.11"
       }
     ],
-    "songpa_count": 50,
-    "songpa_avg": 190732
+    "songpa_count": 0,
+    "songpa_avg": 0
   },
   "signals": [
     "수원 아파트: 보유 11.5년 → 장기보유 구간 진입, 매도 우호적",
