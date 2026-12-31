@@ -1,7 +1,63 @@
 {
-  "date": "2026.12.30",
-  "data_month": "2026년 12월",
+  "date": "2026.12.31",
+  "data_month": "2026년 11월",
   "videos": [
+    {
+      "channel": "부읽남TV",
+      "title": "비트코인 4만 달러 깨져도 투자자가 조금씩 사 모아야 하는 이유 [홍익희 교수]",
+      "link": "https://www.youtube.com/shorts/-rPC6l2QN2g",
+      "pub_ts": 1798669835.0,
+      "pub_date": "12/30"
+    },
+    {
+      "channel": "월급쟁이부자들TV",
+      "title": "\"올해 초만 해도 이럴 줄 몰랐습니다\" 부동산부터 금·비트코인까지, 2026년 자산시장의 반전과 2027년 재테크 전략 [주간머니이슈 · 총결산]",
+      "link": "https://www.youtube.com/watch?v=LG1CcTXK7BM",
+      "pub_ts": 1798668003.0,
+      "pub_date": "12/30"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "\"재건축·재개발 갖고 있어요\" 지금이라도 팔까요?",
+      "link": "https://www.youtube.com/watch?v=ZXw3NKWxSWo",
+      "pub_ts": 1798628409.0,
+      "pub_date": "12/30"
+    },
+    {
+      "channel": "월급쟁이부자들TV",
+      "title": "1,827세대 아파트에 전세가 0개? 세입자들이 결국 매수하는 이유",
+      "link": "https://www.youtube.com/shorts/aSrO83WRzb8",
+      "pub_ts": 1798621833.0,
+      "pub_date": "12/30"
+    },
+    {
+      "channel": "월급쟁이부자들TV",
+      "title": "“저층도 괜찮지 않나요?” 팔 때 피눈물 나는 아파트 특징",
+      "link": "https://www.youtube.com/shorts/pUPARZGJOGo",
+      "pub_ts": 1798621530.0,
+      "pub_date": "12/30"
+    },
+    {
+      "channel": "월급쟁이부자들TV",
+      "title": "6억에서 딱 10만 원 깎은 아파트! 알고 보니 소름 돋는 이유",
+      "link": "https://www.youtube.com/shorts/o8v_81mgymw",
+      "pub_ts": 1798621216.0,
+      "pub_date": "12/30"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "이제 강제로 집 사고 있어요, 한국 부동산에 나타난 이상현상 [나무좋아 풀버전]",
+      "link": "https://www.youtube.com/watch?v=NVCOT3nScn8",
+      "pub_ts": 1798617633.0,
+      "pub_date": "12/30"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "분위기 이상해진 부동산 시장, 27년 집값 정말 무서울 겁니다 [김사부 풀버전]",
+      "link": "https://www.youtube.com/watch?v=aZK6kOFWvxc",
+      "pub_ts": 1798614009.0,
+      "pub_date": "12/30"
+    },
     {
       "channel": "부읽남TV",
       "title": "\"전세 매물 사라진다\" 서울 집값 이렇게 됩니다 [고종완 원장]",
@@ -11,7 +67,7 @@
     },
     {
       "channel": "월급쟁이부자들TV",
-      "title": "강남·마포 거래 절벽인데 정반대 상황… 12억 신고가부터 6억 실수요까지 몰린 ‘이 지역’ 현장 ㅣ 주간부동산",
+      "title": "강남·마포 거래 절벽인데 정반대 상황… 12억 신고가부터 6억 실수요까지 몰린 현장 상황ㅣ주간부동산",
       "link": "https://www.youtube.com/watch?v=drPYzCRbcls",
       "pub_ts": 1798583452.0,
       "pub_date": "12/29"
@@ -24,53 +80,11 @@
       "pub_date": "12/29"
     },
     {
-      "channel": "부읽남TV",
-      "title": "금리 오르면 노도강 집주인들이 강남보다 더 위험한 진짜 이유 [박원갑 수석전문위원]",
-      "link": "https://www.youtube.com/shorts/xY1kP6jfjpQ",
-      "pub_ts": 1798518634.0,
-      "pub_date": "12/29"
-    },
-    {
       "channel": "월급쟁이부자들TV",
       "title": "\"왜 이런 대책까지 나왔을까요?\" 심각해지는 서울 전세난과 내년 부동산 시장의 향방, 2027년 서울 집값은 어떻게 될까? [주간머니이슈 · 부동산]",
       "link": "https://www.youtube.com/watch?v=BTIMuMyQx-0",
       "pub_ts": 1798513212.0,
       "pub_date": "12/29"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "10억 아파트 다들 안 사고 기다리면 결국 '이렇게' 됩니다 [박원갑 수석전문위원]",
-      "link": "https://www.youtube.com/shorts/izc1rcV4CFQ",
-      "pub_ts": 1798507825.0,
-      "pub_date": "12/29"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "분위기 이상해진 부동산 시장, 27년 집값 정말 무서울 겁니다 [고종완 원장 2부]",
-      "link": "https://www.youtube.com/watch?v=0MxLTYKl0MQ",
-      "pub_ts": 1798455605.0,
-      "pub_date": "12/28"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "지금 집값 너무 비싼 거 아닌가요? 기다렸다 집 사도 괜찮을까요 [나무좋아 4부]",
-      "link": "https://www.youtube.com/watch?v=aRiGmLnCA04",
-      "pub_ts": 1798448410.0,
-      "pub_date": "12/28"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "경기 외곽까지 번질 겁니다, 수도권 집값 이제 이렇게 됩니다 [김사부 4부]",
-      "link": "https://www.youtube.com/watch?v=h9deSAsj-2Q",
-      "pub_ts": 1798444838.0,
-      "pub_date": "12/28"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "10억 집 전세가 6억 5천 되면 결국 '이렇게' 될 겁니다 [고종완 원장]",
-      "link": "https://www.youtube.com/shorts/YFPclZtiKK0",
-      "pub_ts": 1798443024.0,
-      "pub_date": "12/28"
     },
     {
       "channel": "월급쟁이부자들TV",
@@ -92,117 +106,9 @@
       "link": "https://www.youtube.com/watch?v=aOjswXniJU4",
       "pub_ts": 1797976839.0,
       "pub_date": "12/22"
-    },
-    {
-      "channel": "아포유 AforU",
-      "title": "이재명의 모교 중앙대 조차... 이어 부산대, 연세대... 그리고 오늘은 서울대!!!",
-      "link": "https://www.youtube.com/watch?v=1DkXsxiRDXU",
-      "pub_ts": 1797896225.0,
-      "pub_date": "12/21"
-    },
-    {
-      "channel": "월급쟁이부자들TV",
-      "title": "\"서울 전역 아파트에서 이미 급매 나오기 시작했다\" 결국 확정된 세제개편, 2027년 서울아파트 급매 늘어날까? (구해줘월부 기사)",
-      "link": "https://www.youtube.com/watch?v=QY8_PnXw1Jw",
-      "pub_ts": 1797804020.0,
-      "pub_date": "12/20"
     }
   ],
-  "market": {
-    "total_count": 1394,
-    "total_districts": 22,
-    "top5_districts": [
-      [
-        "강남구",
-        {
-          "count": 56,
-          "avg": 274653,
-          "max_price": 1950000,
-          "max_name": "PH129"
-        }
-      ],
-      [
-        "용산구",
-        {
-          "count": 13,
-          "avg": 230115,
-          "max_price": 395000,
-          "max_name": "용산파크타워(24-0)"
-        }
-      ],
-      [
-        "성동구",
-        {
-          "count": 16,
-          "avg": 178200,
-          "max_price": 320000,
-          "max_name": "트리마제"
-        }
-      ],
-      [
-        "동작구",
-        {
-          "count": 29,
-          "avg": 156858,
-          "max_price": 226000,
-          "max_name": "이수푸르지오더프레티움"
-        }
-      ],
-      [
-        "강동구",
-        {
-          "count": 53,
-          "avg": 128324,
-          "max_price": 505000,
-          "max_name": "올림픽파크포레온"
-        }
-      ]
-    ],
-    "top5_trades": [
-      {
-        "name": "PH129",
-        "dong": "청담동",
-        "area": 273.96,
-        "price": 1950000,
-        "floor": "14",
-        "date": "2026.12.28"
-      },
-      {
-        "name": "한양4",
-        "dong": "압구정동",
-        "area": 208.65,
-        "price": 840000,
-        "floor": "13",
-        "date": "2026.12.15"
-      },
-      {
-        "name": "현대8차(성수현대:91~95동)",
-        "dong": "압구정동",
-        "area": 163.67,
-        "price": 675000,
-        "floor": "12",
-        "date": "2026.12.12"
-      },
-      {
-        "name": "신현대9차",
-        "dong": "압구정동",
-        "area": 111.38,
-        "price": 660000,
-        "floor": "4",
-        "date": "2026.12.03"
-      },
-      {
-        "name": "한보미도맨션1",
-        "dong": "대치동",
-        "area": 191.07,
-        "price": 580000,
-        "floor": "11",
-        "date": "2026.12.08"
-      }
-    ],
-    "songpa_count": 0,
-    "songpa_avg": 0
-  },
+  "market": {},
   "signals": [
     "수원 아파트: 보유 11.5년 → 장기보유 구간 진입, 매도 우호적",
     "송도 오피스텔: 보유 9.5년 → 장기보유공제 누적 중",
