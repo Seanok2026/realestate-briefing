@@ -1,7 +1,35 @@
 {
-  "date": "2027.01.01",
+  "date": "2027.01.02",
   "data_month": "2026년 12월",
   "videos": [
+    {
+      "channel": "부읽남TV",
+      "title": "신혼부부 몰리는 외곽 아파트, 20년 지나면 결국 '이렇게' 됩니다 [박원갑 수석전문위원]",
+      "link": "https://www.youtube.com/shorts/TwhT8JlOkxM",
+      "pub_ts": 1798853439.0,
+      "pub_date": "01/02"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "내년 집값 전망 의미 없습니다, 부동산 시장 완전히 뒤집힙니다 [박원갑 수석전문위원 풀버전]",
+      "link": "https://www.youtube.com/watch?v=HIcT2dAz2P4",
+      "pub_ts": 1798851607.0,
+      "pub_date": "01/02"
+    },
+    {
+      "channel": "월급쟁이부자들TV",
+      "title": "\"더 이상 우리가 알던 시장이 아닙니다\" 금리 인상부터 서울 집값의 딜레마까지, 2027년 부동산은 어떻게 될까? [주간머니이슈 · 부동산 BEST3]",
+      "link": "https://www.youtube.com/watch?v=KG7dOuvZbwQ",
+      "pub_ts": 1798844401.0,
+      "pub_date": "01/01"
+    },
+    {
+      "channel": "부읽남TV",
+      "title": "예금 vs 미국 지수 투자, 뭐가 답인가요? [상남자들]",
+      "link": "https://www.youtube.com/watch?v=ri3YaBoWY-E",
+      "pub_ts": 1798790432.0,
+      "pub_date": "01/01"
+    },
     {
       "channel": "부읽남TV",
       "title": "지금 부동산 분위기 묘하다, 강남 집값 잡았더니 벌어진 일들 [고종완 원장 풀버전]",
@@ -31,31 +59,10 @@
       "pub_date": "12/31"
     },
     {
-      "channel": "부읽남TV",
-      "title": "양자컴에 코인 털린다? 몇천만 원 투자자는 '이렇게' 됩니다 [홍익희 교수]",
-      "link": "https://www.youtube.com/shorts/TD9Z49GvTVo",
-      "pub_ts": 1798702201.0,
-      "pub_date": "12/31"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "비트코인 4만 달러 깨져도 투자자가 조금씩 사 모아야 하는 이유 [홍익희 교수]",
-      "link": "https://www.youtube.com/shorts/-rPC6l2QN2g",
-      "pub_ts": 1798669835.0,
-      "pub_date": "12/30"
-    },
-    {
       "channel": "월급쟁이부자들TV",
       "title": "\"올해 초만 해도 이럴 줄 몰랐습니다\" 부동산부터 금·비트코인까지, 2026년 자산시장의 반전과 2027년 재테크 전략 [주간머니이슈 · 총결산]",
       "link": "https://www.youtube.com/watch?v=LG1CcTXK7BM",
       "pub_ts": 1798668003.0,
-      "pub_date": "12/30"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "\"안 팔리는데 어떡하죠?\" 지금 재건축에서 벌어지는 이상현상",
-      "link": "https://www.youtube.com/watch?v=ZXw3NKWxSWo",
-      "pub_ts": 1798628409.0,
       "pub_date": "12/30"
     },
     {
@@ -77,13 +84,6 @@
       "title": "6억에서 딱 10만 원 깎은 아파트! 알고 보니 소름 돋는 이유",
       "link": "https://www.youtube.com/shorts/o8v_81mgymw",
       "pub_ts": 1798621216.0,
-      "pub_date": "12/30"
-    },
-    {
-      "channel": "부읽남TV",
-      "title": "외곽 아파트까지 번질 거예요, 수도권 집값 이제 이렇게 됩니다 [나무좋아 풀버전]",
-      "link": "https://www.youtube.com/watch?v=NVCOT3nScn8",
-      "pub_ts": 1798617633.0,
       "pub_date": "12/30"
     },
     {
